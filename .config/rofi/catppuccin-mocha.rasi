@@ -1,0 +1,23 @@
+* {
+  pink: #ff6bff;
+  puple: #8a4dff;
+  red: #d46cff;
+  orange: #ff7ad9;
+  yellow: #a89cff;
+  green: #6be3ff;
+  teal: #5fd7ff;
+  blue: #4c6fff;
+  text: #f4f6ff;
+  subtext1: #bac2de;
+  subtext0: #a6adc8;
+  overlay2: #9399b2;
+  overlay1: #7f849c;
+  overlay0: #6c7086;
+  surface2: #585b70;
+  surface1: #45475a;
+  surface0: #313244;
+  base: #0c1120;
+  mantle: #0f1424;
+  crust: #090e1b;
+}
+
